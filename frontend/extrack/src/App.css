@@ -1,0 +1,61 @@
+body {
+  background: #e6f3ff;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 40%;
+  margin: auto;
+  margin-top: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  background: #0da7d7;
+  padding: 10px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.box {
+  width: 30%;
+  text-align: center;
+}
+
+.green { color: green; font-weight: bold; }
+.red { color: red; font-weight: bold; }
+.blue { color: rgb(0, 0, 94); font-weight: bold; }
+
+.form-box {
+  margin-top: 30px;
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px 0;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #008fc2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+}
